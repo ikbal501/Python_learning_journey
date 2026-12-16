@@ -12,7 +12,7 @@ EATHER FOR EACH ITEM IN A SEQUENCE OR LONG AS A CONDITION REMAINS TRUE"""
 # for i in range(1, 100, 2):
 #    print(i)
 
-for i in range(1, 101, 2):
+for i in range(1001, 2):
     print(f"{i}:ikbal")  # PRINT 1: IKBAL TO 100: IKBAL
 
 fruits = [
