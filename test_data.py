@@ -1,7 +1,22 @@
-age = 20
-name = "ikbal"
+# age = 20
+# name = "ikbal"
 
-print(f"my name is {name} and age is {age}")
+# print(f"my name is {name} and age is {age}")
 
-# print("my name is {} and age is {}".format(name, age))
-# print("my name is %s and my age is %d" % (name, age))
+# # print("my name is {} and age is {}".format(name, age))
+# # print("my name is %s and my age is %d" % (name, age))
+
+
+for i in range(3):  # Outer loop
+    print(i)
+    for j in range(4):
+        print(i, j)  # Inner loop
+        for k in range(5):
+            print(i, j, k)
+
+
+for i in range(20, 0, -1):
+    print(i)
+
+for i in range(-3, -16, -1):
+    print(i)

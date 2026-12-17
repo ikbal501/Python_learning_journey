@@ -1,19 +1,20 @@
-"""A LOOP IN PYTHON IS A CONTROL FLOW OF STATEMENT THAT REPEAT A BLOCK OF CODE MULTIPLE TIME,
-EATHER FOR EACH ITEM IN A SEQUENCE OR LONG AS A CONDITION REMAINS TRUE"""
-
-# IN PYTHON THERE IS ONLY 2 TYPES OF LOOP
+"""PYTHON HAS ONLY 2 TYPES OF LOOP"""
 # 1. FOR LOOP
 # 2. WHILE LOOP
 
-"""FOR LOOP EXAMPLE"""
+"""FOR LOOP"""
+"""USE TO REPEAT A BLOCK OF CODE A FIXED NUMBER OF TIME OR ITERATE OVER A SEQUENCE"""
 # SYNTAX (usng range function):- for i(variable) in range(strat, stop, step):
 #                    code execution
 
-# for i in range(1, 100, 2):
-#    print(i)
+""" for i in range(1, 100, 2):
+        print(i)"""
 
 for i in range(1001, 2):
     print(f"{i}:ikbal")  # PRINT 1: IKBAL TO 100: IKBAL
+
+
+"""SYNTAX (without range function):"""
 
 fruits = [
     "apple",
@@ -44,3 +45,65 @@ for value in student.items():
 
 for key in student:
     print(key)
+
+
+"""WHILE LOOP"""
+"""USE TO REPEAT A BLOCK OF CODE AS LONG AS GIVEN CONDITION IS TRUE"""
+
+"""SYNTAX"""
+# while condition:
+#    code to execute
+
+# ex:
+count = 0
+
+while count <= 10:
+    print(count)
+    count += 2
+
+
+"""NESTED LOOP"""
+"""LOOP IN SIDE OF AN ANTHER LOOP"""
+
+for i in range(3):
+    for j in range(4):
+        for k in range(5):
+            print(i, j, k)
+
+
+"""LOOP CONTROL STATEMENT"""
+"""USED TO CONTROL NORMAL EXECUTION FLOW OF A LOOP"""
+"""PYTHON HAS 3 IMPORTENT CONTROL STATEMENT"""
+
+# 1. BREAK
+# 2. CONTINUE
+# 3. PASS
+
+"""BREAK STATEMENT"""
+"""TERMINATE THE EXECUTION IF CONDITION IS TRUE"""
+
+# EX:-
+for i in range(1, 10):
+    if i == 5:
+        break
+    print(i)
+
+
+"""CONTINUE STATEMENT"""
+"""SKIP 1 STEP AND CONTINUE THE NEXT EXECUTION"""
+
+# EX:-
+for i in range(1, 10):
+    if i == 4:
+        continue
+    print(i)
+
+
+"""PASS STATEMENT"""
+"""USED TO WRITE ANY CODE IN FUTURE AND IT BEHAVE LIKE NORMAL FOR LOOP"""
+
+# EX:-
+for i in range(10):
+    if i == 6:
+        pass
+    print(i)
