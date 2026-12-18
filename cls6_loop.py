@@ -107,3 +107,8 @@ for i in range(10):
     if i == 6:
         pass
     print(i)
+
+
+# 5 TABLE:-
+for i in range(5, 51, 5):
+    print(i)
