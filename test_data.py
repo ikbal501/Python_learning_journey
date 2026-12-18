@@ -1,10 +1,10 @@
-# age = 20
-# name = "ikbal"
+age = 20
+name = "ikbal"
 
-# print(f"my name is {name} and age is {age}")
+print(f"my name is {name} and age is {age}")  # f string syntax
 
-# # print("my name is {} and age is {}".format(name, age))
-# # print("my name is %s and my age is %d" % (name, age))
+print("my name is {} and age is {}".format(name, age))
+print("my name is %s and my age is %d" % (name, age))
 
 
 for i in range(3):  # Outer loop
