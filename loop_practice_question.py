@@ -1,4 +1,4 @@
-"""Accept an integer and Print hello world n times."""
+"""Q1. Accept an integer and Print hello world n times."""
 
 n = int(input("Enter any number: "))
 
@@ -6,25 +6,25 @@ for i in range(1, (n + 1)):
     print("hello world")
 
 
-"""Print natural number up to n"""
+"""Q2. Print natural number up to n"""
 
 for i in range(1, (n + 1)):
     print(i)
 
 
-"""Reverse for loop. Print n to 1"""
+"""Q3. Reverse for loop. Print n to 1"""
 
 for i in range(n, 0, -1):
     print(i)
 
 
-"""Take a number as input and print its table."""
+"""Q4. Take a number as input and print its table."""
 
 for i in range(n, (n * 10) + 1, n):
     print(i)
 
 
-"""Sum up to n terms."""
+"""Q5. Sum up to n terms."""
 
 sum = 0
 for i in range(1, (n + 1)):
@@ -32,7 +32,7 @@ for i in range(1, (n + 1)):
 print(sum)
 
 
-"""Factorial of a number."""
+"""Q6. Factorial of a number."""
 
 factorial = 1
 for i in range(1, (n + 1)):
@@ -40,7 +40,7 @@ for i in range(1, (n + 1)):
 print(factorial)
 
 
-"""Print the sum of all even & odd numbers in a range
+"""Q7. Print the sum of all even & odd numbers in a range
 separately."""
 
 sumOd = 0
@@ -55,14 +55,14 @@ print(sumEvn)
 print(sumOd)
 
 
-"""Print all the factors of a number."""
+"""Q8. Print all the factors of a number."""
 
 for i in range(1, n + 1):
     if n % i == 0:
         print(i)
 
 
-"""Accept a number and check if it a perfect number or not.
+"""9. QAccept a number and check if it a perfect number or not.
 A number whose sum of factors is equal to the number itself"""
 
 perfectNum = 0
@@ -75,3 +75,8 @@ if (perfectNum) == n:
     print(f"{n} is a perfect number")
 else:
     print(f"{n} is not a perfect number")
+
+
+"""Q10. Check wether the number is prime or not."""
+
+"""Q11. Reverse a string without using in build functions."""
