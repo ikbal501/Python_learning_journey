@@ -1,47 +1,47 @@
 import random
 
-# print("Q1. Separate each digit of a number and print it on the new line")
+print("Q1. Separate each digit of a number and print it on the new line")
 
-# num = int(input("enter any number you want to separate: "))
+num = int(input("enter any number you want to separate: "))
 
-# while num > 0:
-#     print(num % 10)
-#     num //= 10
-
-
-# print("Q2. Accept a number and print its reverse")
-
-# num2 = int(input("enter any number you want to reverse: "))
-# reverse = 0
-
-# while num2 > 0:
-#     reverse = reverse * 10 + num2 % 10
-#     num2 //= 10
-
-# print(reverse)
+while num > 0:
+    print(num % 10)
+    num //= 10
 
 
-# print("Q3. Accept a number and check if it is a pallindromic number")
+print("Q2. Accept a number and print its reverse")
 
-# num3 = int(input("Enter any number you want to check if it is a palindrome or not: "))
+num2 = int(input("enter any number you want to reverse: "))
+reverse = 0
 
-# copyNum3 = num3
-# reverse2 = 0
+while num2 > 0:
+    reverse = reverse * 10 + num2 % 10
+    num2 //= 10
 
-# while num3 > 0:
-#     reverse2 = reverse2 * 10 + num3 % 10
-#     num3 //= 10
+print(reverse)
 
-# if len(str(copyNum3)) > 1:
-#     if copyNum3 == reverse2:
-#         print(f"{copyNum3} is a palindrome number")
-#     else:
-#         print(f"{copyNum3} is not a palindrome number")
-# else:
-#     print(
-#         f"{copyNum3} is not a valid number because it has single digit."
-#         " to check the number is palindrome or not Should be more than one digit"
-#     )
+
+print("Q3. Accept a number and check if it is a pallindromic number")
+
+num3 = int(input("Enter any number you want to check if it is a palindrome or not: "))
+
+copyNum3 = num3
+reverse2 = 0
+
+while num3 > 0:
+    reverse2 = reverse2 * 10 + num3 % 10
+    num3 //= 10
+
+if len(str(copyNum3)) > 1:
+    if copyNum3 == reverse2:
+        print(f"{copyNum3} is a palindrome number")
+    else:
+        print(f"{copyNum3} is not a palindrome number")
+else:
+    print(
+        f"{copyNum3} is not a valid number because it has single digit."
+        " to check the number is palindrome or not Should be more than one digit"
+    )
 
 
 print("Q4. make a random number guessing game with python")
