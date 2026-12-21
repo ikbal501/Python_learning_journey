@@ -20,3 +20,17 @@ for i in range(20, 0, -1):
 
 for i in range(-3, -16, -1):
     print(i)
+
+str = "   ikbal ahmed   "
+
+str2 = str.upper()
+print(str2)
+
+str3 = str2.lower()
+print(str3)
+
+str4 = str.strip()
+print(str4)
+
+a = "Hello, World!"
+print(a.replace("o", "J"))
