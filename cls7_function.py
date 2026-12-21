@@ -20,7 +20,7 @@ def hello():
 hello()
 
 
-# EX:- usng argument and parameter
+# EX:- using argument and parameter
 def greet(name):
     print(f"HI {name}")
 
