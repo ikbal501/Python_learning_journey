@@ -79,14 +79,20 @@ print(result)
 
 
 # EX:- Arbitrary Positional arguments (*args)
-def arbitrary(*args):
+def sumMay(*args):
     sum = 0
     for i in args:
         sum += i
     return sum
 
 
-print(arbitrary(10, 20, 30))
+print(sumMay(10, 20, 30))
 
 
 # EX:- Arbitrary keyword argument ()
+def studentDetails(**kwargs):
+    for key, value in kwargs.items():
+        print(f"{key} : {value}")
+
+
+studentDetails(name="ikbal", age=21, vill="datialbori")
