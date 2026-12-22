@@ -3,7 +3,6 @@
 # SYNTAX:-
 """def functionName():
     #code to execute
-    
 functionName()"""
 
 
@@ -41,3 +40,53 @@ def add(a, b):
 multi, sum = add(10, 20)
 print(multi)
 print(sum)
+
+
+# EX:- Function using default parameter
+def wellcome(name, age=21):
+    print(f"{name} is {age} years old")
+
+
+wellcome("ikbal")
+
+
+# EX:- Function using keyword argument
+def userInfo(name, role, level):
+    print(f"{name} is a {level} grade {role}")
+
+
+userInfo(role="student", name="ikbal", level="1st")
+
+# Argument positions changes but using keyword argument they still Intacted.
+
+
+# Checking palindrome or not using function
+def isPalindrome(str):
+    reStr = ""
+    for i in range(len(str) - 1, -1, -1):
+        reStr += str[i]
+
+    if str == reStr:
+        return f"{str} is Palindrome string"
+    else:
+        return f"{str} is not a palindrome string. "
+
+
+result = isPalindrome(
+    str(input("Enter any string you want to check palindrome or not: "))
+)
+print(result)
+
+
+# EX:- Arbitrary Positional arguments (*args)
+def arbitrary(*args):
+    sum = 0
+    for i in args:
+        sum += i
+    return sum
+
+
+print(arbitrary(10, 20, 30))
+
+
+# EX:- Arbitrary keyword argument ()
