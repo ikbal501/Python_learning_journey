@@ -96,3 +96,13 @@ def studentDetails(**kwargs):
 
 
 studentDetails(name="ikbal", age=21, vill="datialbori")
+
+
+def add_numbers(*args):
+    total = 0
+    for i in args:
+        total += i
+    return total
+
+
+print(add_numbers(1, 2, 3, 4, 5))
