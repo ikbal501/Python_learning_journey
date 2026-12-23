@@ -28,6 +28,7 @@ greet("ikbal")
 
 # name is parameter of the function
 # "ikbal" actual value given to the parameter when function called is argument
+# this is also called positional argument
 
 
 # EX:- using return keyword
@@ -96,6 +97,14 @@ def studentDetails(**kwargs):
 
 
 studentDetails(name="ikbal", age=21, vill="datialbori")
+
+
+# Lambda function:-
+sum = lambda x, y: x + y
+print(sum(2, 5))
+
+# lambda function is easy to use for Anonymous function
+# Always use the lambda keyword to make a lambda function.
 
 
 def add_numbers(*args):
