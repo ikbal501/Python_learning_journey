@@ -19,7 +19,7 @@ def hello():
 hello()
 
 
-# EX:- using argument and parameter
+# EX:- using argument and parameter this is also called positional argument
 def greet(name):
     print(f"HI {name}")
 
@@ -28,7 +28,6 @@ greet("ikbal")
 
 # name is parameter of the function
 # "ikbal" actual value given to the parameter when function called is argument
-# this is also called positional argument
 
 
 # EX:- using return keyword
