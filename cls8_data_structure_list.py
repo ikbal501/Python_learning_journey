@@ -116,3 +116,64 @@ res2 = y.pop()
 print(y, res, res2)
 
 # Default value always remove last element of the list
+
+
+"M6. clear()    --> Remove all element from the list"
+
+# EX:-
+movies = ["Ironman", "Thor", "Hulk"]
+
+movies.clear()
+print(movies)
+
+
+"M7. index()    --> Return index of an element"
+
+# EX:-
+num = [1, 20, 4, 8]
+
+print(num.index(8))
+
+
+"M8. count()    --> Count frequency of element in list"
+
+# EX:-
+num1 = [20, 80, 70, 70, 50]
+
+print(num1.count(70))
+
+
+"M9. sort()    --> Arrange ascending and descending order of a list "
+
+# EX:- sort()
+num2 = [20, 10, 1, 70]
+
+num2.sort()
+print(num2)
+
+# EX:- Reverse sort()
+num2.sort(reverse=True)
+print(num2)
+
+
+"M10. reverse()    --> Reverse the list"
+
+# EX:-
+num3 = [20, 7, 100, 80]
+
+num3.reverse()
+print(num3)
+
+# reverse() is different from sort.(reverse=True) because it don't reverse according to element value just reverse the list"
+
+
+"M11. copy()    --> Creat a shallow copy of a list"
+
+# EX:-
+num4 = [10, 70, 80, 2]
+
+num5 = num4.copy()
+num5.append(100)
+
+print(num4)
+print(num5)
