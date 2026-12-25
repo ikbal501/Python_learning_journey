@@ -1,61 +1,61 @@
-# # print(ord("A"))
-# # print(ord("B"))
+print(ord("A"))
+print(ord("B"))
 
-# # print(chr(97))
-# # print(chr(98))
+print(chr(97))
+print(chr(98))
 
-# # """STRING INDEXING"""
+"""STRING INDEXING"""
 
-# # """TO ACCESS ANY CHERECTER FROM STRING IS CALLED STRING INDEXING"""
+"""TO ACCESS ANY CHERECTER FROM STRING IS CALLED STRING INDEXING"""
 
-# # # ex:-
+# ex:-
 
-# # name = "IKBAL AHMED"
-# # print(name[1])  # Expexted output:-> K
+name = "IKBAL AHMED"
+print(name[1])  # Expexted output:-> K
 
-# # """STRING SLICING"""
-# # """CUTTING OUT A SLICE FROM STRING IS CALL STRING SLICING"""
+"""STRING SLICING"""
+"""CUTTING OUT A SLICE FROM STRING IS CALL STRING SLICING"""
 
-# # # ex:-
+# ex:-
 
-# # print(name[1:4:1])  # Expexted output:-> KBA
+print(name[1:4:1])  # Expexted output:-> KBA
 
-# # """TYPE CONVERSION"""
-# # """CONVERT DATA TYPE ONE INTO ANTHER"""
+"""TYPE CONVERSION"""
+"""CONVERT DATA TYPE ONE INTO ANTHER"""
 
-# # ex:-
+# ex:-
 
-# # INTEGER TO STRING
+# INTEGER TO STRING
 
-# num = 100
+num = 100
 
-# num = str(num)
-# print(num)
-# print(type(num))
+num = str(num)
+print(num)
+print(type(num))
 
-# # INTEGER TO FLOAT
+# INTEGER TO FLOAT
 
-# num = float(num)
+num = float(num)
 
-# print(num)
-# print(type(num))
+print(num)
+print(type(num))
 
-# # INTEGER TO BOOLEAN
+# INTEGER TO BOOLEAN
 
-# num = bool(num)
+num = bool(num)
 
-# print(num)
-# print(type(num))
+print(num)
+print(type(num))
 
-# # INTEGER TO COMPLEX
+# INTEGER TO COMPLEX
 
-# num = complex(num)
+num = complex(num)
 
-# print(num)
-# print(type(num))
+print(num)
+print(type(num))
 
-# print(num.real)
-# print(num.imag)
+print(num.real)
+print(num.imag)
 
 # STRING TO INTEGER
 

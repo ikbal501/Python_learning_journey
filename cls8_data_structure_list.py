@@ -1,184 +1,184 @@
-# """A DATA STRUCTURE IS A WAY OF ORGANIZING AND STORING MULTIPLE DATA SO THAT IT CAN BE ACCESSED,
-# MODIFIED, AND PROCESSED EFFICIENTLY."""
+"""A DATA STRUCTURE IS A WAY OF ORGANIZING AND STORING MULTIPLE DATA SO THAT IT CAN BE ACCESSED,
+MODIFIED, AND PROCESSED EFFICIENTLY."""
 
-# """PYTHON HAS 4 BUILT IN DATA STRUCTURE"""
-# # 1. LIST
-# # 2. TUPLE
-# # 3. SET
-# # 4. DICTIONARIES
+"""PYTHON HAS 4 BUILT IN DATA STRUCTURE"""
+# 1. LIST
+# 2. TUPLE
+# 3. SET
+# 4. DICTIONARIES
 
 
-# print("------------------------LIST TOPIC---------------------------------")
-# """A list is an ordered and mutable collection of elements that allows duplicate values."""
+print("------------------------LIST TOPIC---------------------------------")
+"""A list is an ordered and mutable collection of elements that allows duplicate values."""
 
-# # SYNTAX:-
-# list_name = ["element1", "element2", "element3", "element14"]
+# SYNTAX:-
+list_name = ["element1", "element2", "element3", "element14"]
 
-# # EX:-
-# student = ["ikbal", "shirin", "nargish", "sahil"]
-# print(student)
+# EX:-
+student = ["ikbal", "shirin", "nargish", "sahil"]
+print(student)
 
-# # LIST ROLES:-
-# # R1 student is list name
-# # R2 ikbal shirin nargish this are element
-# # R3 It can store any type of data in a same list
-# # R4 list are mutable
-# # R5 list element maintain there ordered
-# # R6 Duplicate element allowed
-# # R7 list element followes indexing position (start from 0)
+# LIST ROLES:-
+# R1 student is list name
+# R2 ikbal shirin nargish this are element
+# R3 It can store any type of data in a same list
+# R4 list are mutable
+# R5 list element maintain there ordered
+# R6 Duplicate element allowed
+# R7 list element followes indexing position (start from 0)
 
 
-# # EX:-
-# exList = ["ikbal", 20, 20, True, 1.5, 2 + 10j]
-# print(exList)
+# EX:-
+exList = ["ikbal", 20, 20, True, 1.5, 2 + 10j]
+print(exList)
 
-# """INDEXING (start from 0)"""
+"""INDEXING (start from 0)"""
 
-# print(exList[0])
-# print(exList[1])
-# print(exList[2])
-# print(exList[3])
-# print(exList[4])
-# print(exList[5])
+print(exList[0])
+print(exList[1])
+print(exList[2])
+print(exList[3])
+print(exList[4])
+print(exList[5])
 
-# """NEGATIVE INDEXING (start from -1)"""
+"""NEGATIVE INDEXING (start from -1)"""
 
-# print(exList[-1])
-# print(exList[-2])
-# print(exList[-3])
-# print(exList[-4])
-# print(exList[-5])
-# print(exList[-6])
+print(exList[-1])
+print(exList[-2])
+print(exList[-3])
+print(exList[-4])
+print(exList[-5])
+print(exList[-6])
 
-# """LIST SLICING:- EXTRACTING SPECIFIC PORTION OF LIST"""
+"""LIST SLICING:- EXTRACTING SPECIFIC PORTION OF LIST"""
 
-# """SYNTAX"""
-# "listName= [start:stop:step]"
-# # start means from which index to start
-# # stop means up to which index should slice (always stop before that index)
-# # step means how far jump each time
-# # if only 1 value available of indexing thats means where to go and start default value 0 and step default value 1
+"""SYNTAX"""
+"listName= [start:stop:step]"
+# start means from which index to start
+# stop means up to which index should slice (always stop before that index)
+# step means how far jump each time
+# if only 1 value available of indexing thats means where to go and start default value 0 and step default value 1
 
-# # EX:-
-# numbers = [10, 20, 30, 40, 50]
+# EX:-
+numbers = [10, 20, 30, 40, 50]
 
-# print(numbers[1:4:1])
+print(numbers[1:4:1])
 
-# """List Methods"""
+"""List Methods"""
 
-# """python provides many built in methods to manipulate list methods"""
+"""python provides many built in methods to manipulate list methods"""
 
-# "M1. append()    --> to add element end of the list"
+"M1. append()    --> to add element end of the list"
 
-# # EX:-
-# fruits = ["apple", "banana", "mango"]
-# print(fruits)
+# EX:-
+fruits = ["apple", "banana", "mango"]
+print(fruits)
 
-# fruits.append("orange")
-# print(fruits)
+fruits.append("orange")
+print(fruits)
 
-# "M2. insert()    --> to add element in specific index"
+"M2. insert()    --> to add element in specific index"
 
-# # EX:-
-# carName = ["BMW", "Audi", "Honda", "Tata"]
+# EX:-
+carName = ["BMW", "Audi", "Honda", "Tata"]
 
-# carName.insert(1, "Mercedes")
-# print(carName)
+carName.insert(1, "Mercedes")
+print(carName)
 
 
-# "M3. extends()    --> add all element of a list to another list"
+"M3. extends()    --> add all element of a list to another list"
 
-# # EX:-
-# a = [1, 2, 3]
-# b = [3, 4, 5, 6]
+# EX:-
+a = [1, 2, 3]
+b = [3, 4, 5, 6]
 
-# a.extend(b)
-# print(a)
+a.extend(b)
+print(a)
 
 
-# "M4. remove()    --> Remove specific value form the list, if duplicate Value available then remove first matching value"
+"M4. remove()    --> Remove specific value form the list, if duplicate Value available then remove first matching value"
 
-# # EX:-
-# x = ["cat", "cow", "cow", "dog", "goat"]
+# EX:-
+x = ["cat", "cow", "cow", "dog", "goat"]
 
-# x.remove("cow")
-# print(x)
+x.remove("cow")
+print(x)
 
 
-# "M5. pop()    --> Remove element according to index and return remove elemet"
+"M5. pop()    --> Remove element according to index and return remove elemet"
 
-# # EX:-
-# y = [20, 10, 50, 100]
+# EX:-
+y = [20, 10, 50, 100]
 
-# res = y.pop(1)
-# res2 = y.pop()
+res = y.pop(1)
+res2 = y.pop()
 
-# print(y, res, res2)
+print(y, res, res2)
 
-# # Default value always remove last element of the list
+# Default value always remove last element of the list
 
 
-# "M6. clear()    --> Remove all element from the list"
+"M6. clear()    --> Remove all element from the list"
 
-# # EX:-
-# movies = ["Ironman", "Thor", "Hulk"]
+# EX:-
+movies = ["Ironman", "Thor", "Hulk"]
 
-# movies.clear()
-# print(movies)
+movies.clear()
+print(movies)
 
 
-# "M7. index()    --> Return index of an element"
+"M7. index()    --> Return index of an element"
 
-# # EX:-
-# num = [1, 20, 4, 8]
+# EX:-
+num = [1, 20, 4, 8]
 
-# print(num.index(8))
+print(num.index(8))
 
 
-# "M8. count()    --> Count frequency of element in list"
+"M8. count()    --> Count frequency of element in list"
 
-# # EX:-
-# num1 = [20, 80, 70, 70, 50]
+# EX:-
+num1 = [20, 80, 70, 70, 50]
 
-# print(num1.count(70))
+print(num1.count(70))
 
 
-# "M9. sort()    --> Arrange ascending and descending order of a list "
+"M9. sort()    --> Arrange ascending and descending order of a list "
 
-# # EX:- sort()
-# num2 = [20, 10, 1, 70]
+# EX:- sort()
+num2 = [20, 10, 1, 70]
 
-# num2.sort()
-# print(num2)
+num2.sort()
+print(num2)
 
-# # EX:- Reverse sort()
-# num2.sort(reverse=True)
-# print(num2)
+# EX:- Reverse sort()
+num2.sort(reverse=True)
+print(num2)
 
 
-# "M10. reverse()    --> Reverse the list"
+"M10. reverse()    --> Reverse the list"
 
-# # EX:-
-# num3 = [20, 7, 100, 80]
+# EX:-
+num3 = [20, 7, 100, 80]
 
-# num3.reverse()
-# print(num3)
+num3.reverse()
+print(num3)
 
-# # reverse() is different from sort.(reverse=True) because it don't reverse according to element value just reverse the list"
+# reverse() is different from sort.(reverse=True) because it don't reverse according to element value just reverse the list"
 
 
-# "M11. copy()    --> Creat a shallow copy of a list"
+"M11. copy()    --> Creat a shallow copy of a list"
 
-# # EX:-
-# num4 = [10, 70, 80, 2]
+# EX:-
+num4 = [10, 70, 80, 2]
 
-# num5 = num4.copy()
-# num5.append(100)
+num5 = num4.copy()
+num5.append(100)
 
-# print(num4)
-# print(num5)
+print(num4)
+print(num5)
 
-# # copy() create a new list and a = b assignment operator (=) both variable point to the exact same list in memory, so changes to one affect the other
+# copy() create a new list and a = b assignment operator (=) both variable point to the exact same list in memory, so changes to one affect the other
 
 
 "BUILT IN FUNCTION WITH THE LIST"
