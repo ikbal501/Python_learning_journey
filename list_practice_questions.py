@@ -38,10 +38,9 @@ print(numbers)
 
 numbers = [10, 20, 10, 30, 20, 40, 10]
 
-print(numbers.count(10))
-print(numbers.count(20))
-print(numbers.count(30))
-print(numbers.count(40))
+for num in [10, 20, 30, 40]:
+    print(f"{num}: {numbers.count(num)}")
+
 
 "@4. Create two separate lists"
 # One containing even numbers.
