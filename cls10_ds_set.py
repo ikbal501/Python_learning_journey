@@ -142,8 +142,8 @@ a = {10, 20, 30, 40, 50}
 b = {40, 50, 60, 70}
 c = {100, 110, 120}
 
-print(a | b)  # Combine both a and b's unique element
-print(a | b | c)  # Combine a, b and c unique element
+print(a | b)  # Combination of both a and b's unique element
+print(a | b | c)  # Combination of a, b and c unique element
 
 "Using Union() method"
 
@@ -151,7 +151,7 @@ print(a.union(b))
 print(a.union(b, c))
 
 
-"OP2 Intersection '$' and intersection() method"
+"OP2 Intersection '&' and intersection() method"
 
 a = {10, 20, 30, 40, 50, 60}
 b = {40, 50, 60, 70}
