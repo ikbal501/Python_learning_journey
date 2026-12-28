@@ -3,8 +3,8 @@ name = "ikbal"
 
 print(f"my name is {name} and age is {age}")  # f string syntax
 
-print("my name is {} and age is {}".format(name, age))
-print("my name is %s and my age is %d" % (name, age))
+print("my name is {} and age is {}".format(name, age))  # noqa: UP032
+print("my name is %s and my age is %d" % (name, age))  # noqa: UP031
 
 
 for i in range(3):  # Outer loop
