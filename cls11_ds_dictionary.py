@@ -1,5 +1,7 @@
 "DICTIONARY:- A Python dictionary is a mutable, built-in collection of key-value pairs where each unique key maps to an associated value."
 
+"---------------------------------PART 1------------------------------------------"
+
 # EX:-
 student = {"name": "Ikbal", "age": 21, "course": "Python", "marks": 85}
 print(student)
@@ -72,3 +74,176 @@ print(type(stu))
 stu3 = dict(name="Ikbal", age=21)  # noqa: C408
 print(stu3)
 print(type(stu3))
+
+
+"-------------------------------PART 2-------------------------------------------------"
+
+"1. ACCESSING DICTIONAY VALUE"
+# 2 main methods to access dictinay value
+
+"M1. Using square brackets []"
+
+studentData = {
+    "name": "ikbal",
+    "age": 21,
+    "subject": "python",
+    "Vill": "Datialbori",
+    "Height": 6,
+}
+
+print(studentData["subject"])
+print(studentData["age"])
+print(studentData["Vill"])
+# print(studentData["marks"])  # keyError
+# if key does't exist it will give an error
+
+"M2. Using get()"
+
+print(studentData.get("name"))
+print(studentData.get("Height"))
+print(studentData.get("marks"))  # return non
+# if key does't exist it will return non
+
+# Default value
+print(studentData.get("marks", 0))
+# if marks key does't exist it will return default value 0
+
+
+"2. ADDING NEW KEY-VALUE PAIRS"
+# In dictionary adding new key value pair use square brackets
+
+# EX:-
+subMarks = {"math": 100, "physics": 98, "english": 78}
+
+subMarks["chemistry"] = 74
+subMarks["Botany"] = 51
+subMarks["zology"] = 53
+subMarks["assamese"] = 77
+# If key already exists, then add no new entry. Just update the old value with the new.
+
+print(subMarks)
+
+
+"3. UPDATING DICTIONARY VALUE"
+
+stuInfo = {"name": "Ikbal", "age": 20, "subject": "JavaScript"}
+
+stuInfo["age"] = 21
+stuInfo["subject"] = "Python"
+
+print(stuInfo)
+
+
+"4. DELETING KEY VALUE PAIRS"
+# Dictionay has many methods to delete element
+
+"M1. del"
+
+# EX:-
+stuInfo1 = {"name": "ikbal", "age": 21, "subject": "Python"}
+
+del stuInfo1["age"]
+print(stuInfo1)
+
+"M2. pop()"
+
+# EX:-
+stuInfo2 = {"name": "ikbal", "age": 21, "subject": "Python"}
+
+result = stuInfo2.pop("name")
+# pop() return deleted value
+
+print(stuInfo2)
+print(result)
+
+"M3. popitem()"
+
+# EX:-
+stuInfo3 = {"name": "ikbal", "age": 21, "subject": "Python"}
+
+result2 = stuInfo3.popitem()
+# popitem() remove last key-value from the dictionary and return
+
+print(stuInfo3)
+print(result2)
+
+"M4. clear()"
+
+# EX:-
+data = {"name": "ikbal", "age": 21}
+
+data.clear()
+# Delete all key-value from the dictionary
+
+print(data)
+
+
+"5. CHECKING WHEATHER A KEY EXIST."
+
+# Membership operator used 'in'
+
+# EX:-
+stuData = {"name": "Ikbal", "age": 21}
+
+print("name" in stuData)  # True
+print("marks" in stuData)  # False
+# in by default checked keys not values
+
+# for checking values:-
+print("Ikbal" in stuData.values())  # True
+print(80 in stuData.values())  # False
+
+
+"6. DICTIONAY LENGTH"
+
+# EX:-
+stuData2 = {"name": "Ikbal", "age": 21, "subject": "Python"}
+
+print(len(stuData2))
+# Length count total key-value pairs
+
+
+"7. NESTED DICTIONARY"
+# Dictionary inside a dictionary
+
+# EX:-
+studentData = {
+    "student1": {"name": "ikbal", "age": 21, "subject": "Python", "Phn no": 9864441998},
+    "student2": {"name": "shirin", "age": 22, "subject": "BA", "Phn no": 8822686809},
+    "student3": {"name": "nargish", "age": 23, "subject": "BSc", "Phn no": 8822821573},
+    "student4": {"name": "sahil", "age": 20, "subject": "MBBS", "phn no": 8486495461},
+}
+
+print(studentData["student1"]["name"])
+print(studentData["student2"]["age"])
+print(studentData["student3"]["subject"])
+print(studentData.get("student4").get("phn no"))
+
+
+"ITERATING THROUGH A DICTIONARY"
+# We can play loop through dictionary element
+
+# EX:- Loop through key
+
+stuinfo = {"name": "ikbal", "age": 21, "subject": "Python"}
+
+for key in stuinfo:
+    print(key)
+
+# Loop through value
+for value in stuinfo.values():
+    print(value)
+
+# Loop through key-value pairs
+for key, value in stuinfo.items():
+    print(f"{key}: {value}")
+
+
+numbers = [10, 20, 10, 30, 20, 10]
+
+frequency = {}
+
+for num in numbers:
+    frequency[num] = frequency.get(num, 0) + 1
+
+print(frequency)
