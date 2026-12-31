@@ -71,7 +71,7 @@ print(type(stu))
 "2ND METHOD TO CREATE DICTIONARY:-"
 
 # EX:-
-stu3 = dict(name="Ikbal", age=21)  # noqa: C408
+stu3 = dict(name="Ikbal", age=21)  # noqa: C408, RUF100
 print(stu3)
 print(type(stu3))
 
@@ -239,6 +239,10 @@ for key, value in stuinfo.items():
     print(f"{key}: {value}")
 
 
+"PRACTICAL EXAMPLE"
+
+"Q. Count frequency of an element"
+
 numbers = [10, 20, 10, 30, 20, 10]
 
 frequency = {}
@@ -247,3 +251,55 @@ for num in numbers:
     frequency[num] = frequency.get(num, 0) + 1
 
 print(frequency)
+
+"Q. Calculate total marks and percentage (%)"
+
+marks = {
+    "math": 100,
+    "physics": 98,
+    "chemistry": 71,
+    "english": 77,
+    "assamese": 80,
+    "zology": 43,
+    "botany": 41,
+}
+
+totalMarks = sum(marks.values())
+percantage = totalMarks / len(marks)
+
+print(totalMarks)
+print(percantage)
+print(min(marks.values()))
+
+
+marks = {"Ikbal": 85, "Rahul": 90, "Aman": 95}
+
+highest = max(marks, key=marks.get)
+
+print(highest)
+print(marks[highest])
+
+"--------------------------------PART 3-----------------------------------------------"
+
+"DICTIONARY METHODS"
+
+"M1. keys()"
+# Return all keys of the dictionary
+
+student = {"name": "Ikbal", "age": 21, "course": "Python"}
+
+# EX:-
+print(student.keys())
+# By default keys return return dict_keys([]).
+
+print(list(student.keys()))
+# For list we use lsit like this
+
+"M2. values()"
+
+# EX:-
+print(student.values())
+# By default values return  return dict_values([]).
+
+print(list(student.values()))
+# For list we use lsit like this
