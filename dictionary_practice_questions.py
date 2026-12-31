@@ -6,3 +6,104 @@
 # is_student: True
 
 student = {"name": "Ikbal", "age": 21, "language": "Python", "is_student": True}
+
+
+"Q2. Access and Update of an given dictionary "
+
+student = {"name": "Ikbal", "age": 21, "course": "Python", "marks": 85}
+
+# Tasks:-
+# Print student name.
+# Print student age.
+# Update marks to 95.
+# Add "city": "Nagaon".
+# Print the final Dictionary.
+
+print(student["name"])
+print(student["age"])
+student["marks"] = 95
+student["city"] = "Nagaon"
+print(student)
+
+
+"Q3. Safe Access of a given dictionary"
+
+employee = {"name": "Rahul", "salary": 30000, "department": "IT"}
+
+# Tasks:-
+# Access salary using get().
+# Access "experience" using get().
+# If experience doesn't exist, return 0.
+
+print(employee.get("salary"))
+print(employee.get("experience", 0))
+
+
+"Q4. Deletion of a given dictionary"
+
+product = {"name": "Laptop", "price": 50000, "brand": "HP", "stock": 10}
+
+# Tasks:-
+# Delete "brand" using del.
+# Remove "stock" using pop() and store its returned Value.
+# Print the removed Value.
+# Print the final Dictionary.
+
+del product["brand"]
+rmVel = product.pop("stock")
+print(rmVel)
+print(product)
+
+
+"Q5. iteration of a given dictionary"
+
+marks = {"Math": 90, "Science": 85, "English": 80, "Computer": 95}
+
+# Tasks:-
+# Print all Keys.
+# Print all Values.
+# Print each subject with its marks.
+# Calculate total marks.
+# Calculate average marks.
+
+for key in marks:
+    print(key)
+
+
+for vel in marks.values():
+    print(vel)
+
+
+for key, vel in marks.items():
+    print(key, ":", vel)
+
+
+totalMarks = sum(marks.values())
+print(totalMarks)
+print(f"average marks is: {totalMarks / len(marks)}")
+
+
+"Q. Frequency counter of a given dictionary"
+
+numbers = [10, 20, 10, 30, 20, 10, 40, 30, 20]
+
+# Create a program that:-
+# Counts the frequency of every number.
+# Stores the result in a Dictionary.
+# Prints the final Dictionary.
+
+count = {}
+
+for num in numbers:
+    count[num] = numbers.count(num)
+
+print(count)
+
+"---------------------------OR-----------------------------------"
+
+count2 = {}
+
+for num in numbers:
+    count2[num] = count2.get(num, 0) + 1
+
+print(count2)
