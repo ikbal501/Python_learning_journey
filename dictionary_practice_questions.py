@@ -83,7 +83,7 @@ print(totalMarks)
 print(f"average marks is: {totalMarks / len(marks)}")
 
 
-"Q. Frequency counter of a given dictionary"
+"Q6. Frequency counter of a given dictionary"
 
 numbers = [10, 20, 10, 30, 20, 10, 40, 30, 20]
 
@@ -107,3 +107,69 @@ for num in numbers:
     count2[num] = count2.get(num, 0) + 1
 
 print(count2)
+
+"Q7. Use keys(), value(), item() in given dictionary"
+
+employee = {"name": "Rahul", "age": 25, "salary": 35000, "department": "IT"}
+
+# Print all Keys.
+# Print all Values.
+# Print all Key-Value pairs.
+
+print(employee.keys())
+print(employee.values())
+print(employee.items())
+
+"Q8. Use update in given dictionary"
+
+student = {"name": "Ikbal", "age": 21}
+
+# Update age to 22.
+# Add course "Python".
+# Add city "Nagaon".
+
+student.update({"age": 22})
+student.update({"course": "Python", "city": "Nagaon"})
+print(student)
+
+
+"Q9. Use setdefault in given dictionary"
+
+product = {"name": "Laptop", "price": 50000}
+
+# Use setdefault() to get "name" with default "Computer".
+# Use setdefault() to add "brand" with value "HP".
+# Print the final Dictionary.
+
+res = product.setdefault("name", "Computer")
+print(res)
+
+product.setdefault("Brand", "HP")
+print(product)
+
+
+"Q10. Use fromkeys()"
+
+subjects = ["Math", "Science", "English", "Computer"]
+
+# Create a Dictionary where every subject has an initial Value of 0.
+
+newDict = dict.fromkeys(subjects, 0)
+print(newDict)
+
+
+"Q11. Use copy() in given dictionary"
+
+original = {"name": "Ikbal", "age": 21, "course": "Python"}
+
+# Create a copy.
+# Change the copied Dictionary's age to 22.
+# Add "city": "Nagaon" to the copy.
+# Print both Dictionaries and verify that the original remains unchanged.
+
+copyDict = original.copy()
+copyDict["age"] = 22
+copyDict["city"] = "Nagaon"
+
+print(original)
+print(copyDict)
