@@ -303,3 +303,67 @@ print(student.values())
 
 print(list(student.values()))
 # For list we use lsit like this
+
+"M3. Items()"
+
+stuMarks = {
+    "Math": 98,
+    "Physics": 92,
+    "Chemistry": 81,
+    "Assamese": 77,
+    "English": 74,
+    "Biology": 56,
+}
+
+print(stuMarks.items())
+
+"M4. Update()"
+# Updating or adding multiple key-value pairs in existing dictionary
+
+# EX1:- Adding new key-value
+student = {"Name": "Ikbal", "Age": 21, "Subject": "Python"}
+
+student.update({"Vill": "Borbori", "Phn No.": 9864441998})
+print(student)
+
+# EX2:- Updating existing key
+student.update({"Vill": "Datialbori"})
+print(student)
+
+"M5. Setdefault()"
+# This method is important:-
+
+# EX1:- If key already exist then it will return Original value, not overwrite the value and dictionary still same
+student = {"name": "ikbal", "age": 21}
+res = student.setdefault("name", "Ikbal")
+
+print(res)
+print(student)
+
+# EX2:- If key does't exist it will add new key-value pair and return the value and modify the original dictionary
+res2 = student.setdefault("subject", "Python")
+print(res2)
+print(student)
+
+"M6. Copy()"  # Create shallow copy of the dictionary
+
+student = {"name": "Ikbal", "age": 21, "Subject": "Python"}
+
+copyStu = student.copy()
+copyStu["age"] = 22
+print(student)
+print(copyStu)
+
+"M7. Fromkey()"
+# This method create new dictionay from given keys and assign samne initial value to all keys
+
+# EX:-
+
+subject = ["Math", "Science", "Biology,"]
+
+newDict = dict.fromkeys(subject, 30)
+exDict = dict.fromkeys(subject)
+# If we don't provide default value it will retun value as non
+
+print(newDict)
+print(exDict)
