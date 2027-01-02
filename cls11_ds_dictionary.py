@@ -284,7 +284,7 @@ print(marks[highest])
 "DICTIONARY METHODS"
 
 "M1. keys()"
-# Return all keys of the dictionary
+# It return only all keys of the dictionary
 
 student = {"name": "Ikbal", "age": 21, "course": "Python"}
 
@@ -296,6 +296,7 @@ print(list(student.keys()))
 # For list we use lsit like this
 
 "M2. values()"
+# It return only all value of the dictionary
 
 # EX:-
 print(student.values())
