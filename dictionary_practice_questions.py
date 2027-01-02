@@ -173,3 +173,32 @@ copyDict["city"] = "Nagaon"
 
 print(original)
 print(copyDict)
+
+
+"Q12. Given nums list, create a dictionary where each number is the key and its square is the value."
+
+nums = [1, 2, 3, 4, 5]
+
+sqDict = {n: n**2 for n in nums}
+print(sqDict)
+
+"Q13. Given fruits list, create a dictionary where each fruit is the key and its length is the value."
+
+fruits = ["apple", "banana", "mango", "orange", "papaya", "kiwi", "avocado"]
+
+frutDict = {fruits[f]: len(fruits[f]) for f in range(len(fruits))}
+print(frutDict)
+
+"Q14. Given nums list, create a dictionary containing only numbers greater than 20, with their cubes as values."
+
+nums = [10, 15, 20, 25, 30]
+
+cubeDict = {n: n**3 for n in nums if n > 20}
+print(cubeDict)
+
+"Q15. Given Student and their marks, create a new dictionary containing only students who scored 80 or above."
+
+stuMarks = {"Rahul": 75, "Aman": 90, "Ikbal": 85}
+
+newDict = {keys: val for keys, val in stuMarks.items() if val >= 80}
+print(newDict)
