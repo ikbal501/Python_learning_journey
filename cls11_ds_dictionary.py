@@ -367,3 +367,19 @@ exDict = dict.fromkeys(subject)
 
 print(newDict)
 print(exDict)
+
+"DICTIONARY COMPREHENSION"  # Dcitionary comprehension is a shorter way to create a dictionary using single line of code
+
+# EX1:-
+nums = [1, 2, 3, 4, 5, 6]
+sqDict = {n: n**2 for n in nums if n % 2 == 0}
+
+print(nums)
+print(sqDict)
+
+# EX2:-
+names = ["ikbal", "shirin", "nargish", "sahil", "isha"]
+UpperDict = {nm: nm.upper() for nm in names}
+
+print(names)
+print(UpperDict)
