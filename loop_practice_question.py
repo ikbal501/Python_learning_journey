@@ -61,7 +61,7 @@ for i in range(1, n + 1):
         print(i)
 
 
-print("Q9. QAccept a number and check if it a perfect number or not.")
+print("Q9. Accept a number and check if it a perfect number or not.")
 
 perfectNum = 0
 for i in range(1, n):
